@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://acornplayground.org"><img src="images/acorn-playground.png" alt="Acorn Playground: BBC Micros and Acorn Archimedes, on your Mac and in your browser" width="820"></a>
+  <a href="https://acornplayground.org"><img src="images/acorn-playground.png" alt="Acorn Playground: BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser" width="820"></a>
 </p>
 
 <h3 align="center">
@@ -7,16 +7,17 @@
 </h3>
 
 <p align="center">
-  BBC Micros and Acorn Archimedes, on your Mac and in your browser.<br>
+  BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser.<br>
   Emulators that run them for real, a RISC OS ROM rebuilt from public source,<br>
   and tools to write and debug their programs in VS Code.
 </p>
 
 <p align="center">
   <a href="https://acornplayground.org/play/macbeeb"><b>Switch on a BBC Micro</b></a> ·
+  <a href="https://acornplayground.org/play/macelk"><b>Switch on an Electron</b></a> ·
   <a href="https://acornplayground.org/play/macarch"><b>Switch on an Archimedes</b></a> ·
   <a href="https://acornplayground.org/play/mandelbrot"><b>Eight-BBC Mandelbrot</b></a><br>
-  <sub>All three run right there, in your browser. No downloads, nothing to install.</sub>
+  <sub>All four run right there, in your browser. No downloads, nothing to install.</sub>
 </p>
 
 ---
@@ -31,9 +32,17 @@
     </td>
   </tr>
   <tr>
+    <td width="96" align="center"><a href="https://acornplayground.org/macelk"><img src="images/macelk.png" width="72" alt=""></a></td>
+    <td>
+      <a href="https://acornplayground.org/macelk"><b>MacElk</b></a> · <a href="https://github.com/acorn-playground/macelk">source</a><br>
+      The Acorn Electron, on your Mac. The Electron Top 20 ready to play from tape, the Plus 1, the Plus 3 and
+      dozens of cartridges and upgrades, a debugger, rewind, and an MCP server for AI agents.
+    </td>
+  </tr>
+  <tr>
     <td width="96" align="center"><a href="https://acornplayground.org/macarch"><img src="images/macarch.png" width="72" alt=""></a></td>
     <td>
-      <a href="https://acornplayground.org/macarch"><b>MacArch</b></a> · <a href="https://github.com/JamesRandall/macarc">source</a><br>
+      <a href="https://acornplayground.org/macarch"><b>MacArch</b></a> · <a href="https://github.com/acorn-playground/macarch">source</a><br>
       The Acorn Archimedes, on your Mac. ARM2, ARM3 and ARM250 machines running RISC OS, a shelf of Archimedes
       classics, Econet with Acorn's own file server, and an ARM assembler and debugger.
     </td>
