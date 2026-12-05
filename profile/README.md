@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://acornplayground.org"><img src="images/acorn-playground.png" alt="Acorn Playground: BBC Micros and Acorn Archimedes, on your Mac and in your browser" width="820"></a>
+  <a href="https://acornplayground.org"><img src="images/acorn-playground.png" alt="Acorn Playground: BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser" width="820"></a>
 </p>
 
 <h3 align="center">
@@ -7,16 +7,17 @@
 </h3>
 
 <p align="center">
-  BBC Micros and Acorn Archimedes, on your Mac and in your browser.<br>
+  BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser.<br>
   Emulators that run them for real, a RISC OS ROM rebuilt from public source,<br>
   and tools to write and debug their programs in VS Code.
 </p>
 
 <p align="center">
   <a href="https://acornplayground.org/play/macbeeb"><b>Switch on a BBC Micro</b></a> ·
+  <a href="https://acornplayground.org/play/macelk"><b>Switch on an Electron</b></a> ·
   <a href="https://acornplayground.org/play/macarch"><b>Switch on an Archimedes</b></a> ·
   <a href="https://acornplayground.org/play/mandelbrot"><b>Eight-BBC Mandelbrot</b></a><br>
-  <sub>All three run right there, in your browser. No downloads, nothing to install.</sub>
+  <sub>All four run right there, in your browser. No downloads, nothing to install.</sub>
 </p>
 
 ---
@@ -28,6 +29,14 @@
       <a href="https://acornplayground.org/macbeeb"><b>MacBeeb</b></a> · <a href="https://github.com/acorn-playground/macbeeb">source</a><br>
       The BBC Micro, on your Mac. A cycle-exact Model B, B+, Master 128 or Compact, with second processors, the classics
       ready to play, a debugger for 6502 and BBC BASIC, and classrooms of BBCs on Econet, across the Internet too.
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><a href="https://acornplayground.org/macelk"><img src="images/macelk.png" width="72" alt=""></a></td>
+    <td>
+      <a href="https://acornplayground.org/macelk"><b>MacElk</b></a> · <a href="https://github.com/acorn-playground/macelk">source</a><br>
+      The Acorn Electron, on your Mac. The Electron Top 20 ready to play from tape, the Plus 1, the Plus 3 and
+      dozens of cartridges and upgrades, a debugger, rewind, and an MCP server for AI agents.
     </td>
   </tr>
   <tr>
