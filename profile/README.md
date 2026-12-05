@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://acornplayground.org"><img src="images/acorn-playground.png" alt="Acorn Playground: BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser" width="820"></a>
+  <a href="https://acornplayground.org"><img src="images/acorn-playground-macelk.png" alt="Acorn Playground: BBC Micros, Acorn Electrons and Archimedes, on your Mac and in your browser" width="820"></a>
 </p>
 
 <h3 align="center">
