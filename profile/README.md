@@ -42,7 +42,7 @@
   <tr>
     <td width="96" align="center"><a href="https://acornplayground.org/macarch"><img src="images/macarch.png" width="72" alt=""></a></td>
     <td>
-      <a href="https://acornplayground.org/macarch"><b>MacArch</b></a> · <a href="https://github.com/JamesRandall/macarc">source</a><br>
+      <a href="https://acornplayground.org/macarch"><b>MacArch</b></a> · <a href="https://github.com/acorn-playground/macarch">source</a><br>
       The Acorn Archimedes, on your Mac. ARM2, ARM3 and ARM250 machines running RISC OS, a shelf of Archimedes
       classics, Econet with Acorn's own file server, and an ARM assembler and debugger.
     </td>
