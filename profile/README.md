@@ -73,6 +73,22 @@
       browsers join one network, talking with Acorn's own network software: file servers, printers, <code>*I AM</code>.
     </td>
   </tr>
+  <tr>
+    <td width="96" align="center"><a href="https://github.com/acorn-playground/bbc-trek"><img src="images/bbc-trek.png" width="54" alt=""></a></td>
+    <td>
+      <a href="https://github.com/acorn-playground/bbc-trek"><b>BBC-Trek</b></a><br>
+      A starship strategy game for the BBC Micro, written in 6502 assembler. It plays in Mode 1 with an AMX mouse
+      on a Master 128, or a Model B or B+ with sideways RAM, and comes with a boxed disc and a flight handbook.
+    </td>
+  </tr>
+  <tr>
+    <td width="96" align="center"><a href="https://github.com/acorn-playground/arc-trek"><img src="images/arc-trek.png" width="54" alt=""></a></td>
+    <td>
+      <a href="https://github.com/acorn-playground/arc-trek"><b>ArcTrek</b></a><br>
+      The same mission, made for the Archimedes. A RISC OS desktop game with sampled sound, in two editions:
+      Mode 12 for the A3000 and VGA for the A5000. Each comes with its own box and flight handbook.
+    </td>
+  </tr>
 </table>
 
 ---
